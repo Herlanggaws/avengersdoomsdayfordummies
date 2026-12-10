@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avengers Doomsday buat Pemula</title>
+<meta name="claude:search" content="Halaman penjelasan fan-made yang lucu dan gampang untuk memahami Avengers: Doomsday: multiverse, incursion, variant, TVA, dan kenapa Loki serta Steve Rogers balik lagi. Gaya komik pop kuning-hitam-merah dengan diagram dua Bumi tabrakan, simulator incursion, timeline Loki, peta universe, dan kuis singkat. Mirip buku panduan For Dummies versi komik.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: temen nongkrong yang ngerti Marvel, ngejelasin sambil ngakak, tapi faktanya rapi.
+   IDEA: buku komik pop "For Dummies" — panel, balon kata, cap SFX.
+   PICTURE: dua Bumi nyaris tabrakan di atas pohon timeline yang bercabang.
+   COLOUR and TYPE: kuning komik dominan, tinta hitam, merah ledakan, biru Bumi; Bangers + Nunito.
+   LAYOUT: panel komik bergaris tebal, satu kolom cerita, grid kartu di kamus. */
+:root{color-scheme:light dark;--bg:light-dark(#ffd60a,#16140f);--ink:light-dark(#141210,#fff6d6);--paper:light-dark(#fffdf3,#221f17);--red:#ff3b2f;--blue:#1d8fe0;--org:#ff9a1f;--line:light-dark(#141210,#fff6d6);--mut:light-dark(#4a443a,#cfc6a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:26px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1140px;margin:0 auto}
+.panel{background:var(--paper);border:4px solid var(--line);box-shadow:8px 8px 0 var(--line);border-radius:6px;padding:clamp(18px,3vw,32px)}
+.tag{display:inline-block;font-size:13px;font-weight:900;padding:2px 10px;border:2px solid var(--line);border-radius:99px;background:var(--bg)}
+.tag.r{background:var(--red);color:#fff}.tag.b{background:var(--blue);color:#fff}
+.mut{color:var(--mut);font-size:14px}
+button{font:inherit;font-weight:900;min-height:44px;padding:8px 18px;border:3px solid var(--line);border-radius:8px;background:var(--red);color:#fff;box-shadow:4px 4px 0 var(--line);cursor:pointer}
+button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}button:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(46px,8vw,92px);margin:.1em 0 .2em}
+.hero h1 span{display:block;font-size:.45em;color:var(--red);-webkit-text-stroke:0}
+.bubble{position:relative;background:var(--paper);border:4px solid var(--line);border-radius:22px;padding:14px 18px;font-weight:700;margin-top:14px}
+.bubble::after{content:"";position:absolute;left:34px;bottom:-22px;border:12px solid transparent;border-top:14px solid var(--line)}
+.art{aspect-ratio:1/1;max-height:520px;width:100%}
+.art svg{width:100%;height:100%;display:block}
+.boom{animation:pulse 1.6s ease-in-out infinite;transform-origin:300px 205px}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.nav a{font-weight:900;font-size:14px;text-decoration:none;padding:6px 12px;border:3px solid var(--line);border-radius:8px;background:var(--paper)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.art{max-height:380px}}
+</style>
+<header class="band"><div class="wrap hero">
+  <div>
+    <span class="tag r">Panduan pemula, edisi anti-bingung</span>
+    <h1>Avengers: Doomsday buat Pemula <span>biar lu ga banyak nanya ke pacar lu pas nonton</span></h1>
+    <p>Multiverse, incursion, variant, TVA, Loki yang harusnya udah nggak ada, Captain America yang harusnya udah pensiun... tenang. Semua dijelasin di sini pakai bahasa manusia, bukan bahasa nerd.</p>
+    <div class="bubble">Tayang di bioskop Indonesia <b>16 Desember 2026</b>, dua hari lebih cepat dari Amerika. Halaman ini <b>bebas spoiler film</b>: isinya cuma yang udah resmi dari film, series, trailer, dan wawancara, plus rumor yang ditandai jelas.</div>
+    <nav class="nav"><a href="#kamus">Kamus kilat</a><a href="#cabang">Main timeline</a><a href="#incursion">Incursion</a><a href="#loki">Kok Loki balik?</a><a href="#cap">Kok Cap balik?</a><a href="#peta">Peta universe</a><a href="#variant">Cari variant lu</a><a href="#pr">PR nonton</a><a href="#kuis">Kuis</a></nav>
+  </div>
+  <div class="art" aria-label="Ilustrasi dua Bumi dari universe berbeda nyaris tabrakan di atas pohon timeline">
+  <svg viewBox="0 0 600 600" role="img">
+    <defs>
+      <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="2.6" fill="#141210" opacity=".16"/></pattern>
+      <radialGradient id="e1" cx=".35" cy=".3"><stop offset="0" stop-color="#7fd0ff"/><stop offset=".6" stop-color="#1d8fe0"/><stop offset="1" stop-color="#0b4f86"/></radialGradient>
+      <radialGradient id="e2" cx=".35" cy=".3"><stop offset="0" stop-color="#ffd59a"/><stop offset=".6" stop-color="#ff9a1f"/><stop offset="1" stop-color="#b85a00"/></radialGradient>
+      <radialGradient id="sky" cx=".5" cy=".35"><stop offset="0" stop-color="#ff6a4d"/><stop offset=".7" stop-color="#d71f14"/><stop offset="1" stop-color="#7a0c06"/></radialGradient>
+    </defs>
+    <rect x="8" y="8" width="584" height="584" rx="10" fill="url(#sky)" stroke="#141210" stroke-width="8"/>
+    <rect x="8" y="8" width="584" height="584" rx="10" fill="url(#dots)"/>
+    <g fill="none" stroke="#fff2a8" stroke-linecap="round" opacity=".9">
+      <path d="M300 590 C300 520 300 470 300 430" stroke-width="16"/>
+      <path d="M300 470 C250 440 200 430 120 380" stroke-width="7"/><path d="M300 470 C350 440 400 430 480 380" stroke-width="7"/>
+      <path d="M300 440 C270 400 230 380 170 330" stroke-width="5"/><path d="M300 440 C330 400 370 380 430 330" stroke-width="5"/>
+      <path d="M120 380 C90 360 70 340 50 320" stroke-width="3"/><path d="M480 380 C510 360 530 340 550 320" stroke-width="3"/>
+      <path d="M170 330 C150 310 140 290 130 270" stroke-width="3"/><path d="M430 330 C450 310 460 290 470 270" stroke-width="3"/>
+    </g>
+    <circle cx="300" cy="432" r="14" fill="#fff2a8" stroke="#141210" stroke-width="4"/>
+    <ellipse cx="208" cy="300" rx="92" ry="12" fill="#000" opacity=".25"/>
+    <ellipse cx="402" cy="300" rx="92" ry="12" fill="#000" opacity=".25"/>
+    <g stroke="#141210" stroke-width="6">
+      <circle cx="208" cy="205" r="92" fill="url(#e1)"/>
+      <circle cx="402" cy="205" r="92" fill="url(#e2)"/>
+    </g>
+    <path d="M160 160c20-12 40-8 50 6s-6 26 10 36-8 30-28 22-34-6-38-24 0-30 6-40z" fill="#3fbf6a" opacity=".85"/>
+    <path d="M410 150c24 0 40 14 36 30s-24 14-26 30-26 18-36 2 4-62 26-62z" fill="#fff0c8" opacity=".75"/>
+    <path d="M150 150a92 92 0 0 1 60-35" stroke="#fff" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>
+    <path d="M345 150a92 92 0 0 1 60-35" stroke="#fff" stroke-width="6" fill="none" opacity=".7" stroke-linecap="round"/>
+    <g class="boom">
+      <polygon points="300,140 314,180 352,168 326,200 362,220 320,226 330,268 300,240 270,268 280,226 238,220 274,200 248,168 286,180" fill="#ffd60a" stroke="#141210" stroke-width="5"/>
+    </g>
+    <text x="300" y="214" text-anchor="middle" font-family="Bangers,Impact" font-size="30" fill="#141210">KRAK!</text>
+    <g font-family="Bangers,Impact" font-size="26" text-anchor="middle">
+      <rect x="138" y="318" width="140" height="38" rx="6" fill="#fffdf3" stroke="#141210" stroke-width="4"/>
+      <text x="208" y="346" fill="#141210">BUMI A</text>
+      <rect x="332" y="318" width="140" height="38" rx="6" fill="#fffdf3" stroke="#141210" stroke-width="4"/>
+      <text x="402" y="346" fill="#141210">BUMI B</text>
+      <rect x="196" y="520" width="208" height="38" rx="6" fill="#141210"/>
+      <text x="300" y="548" fill="#fff2a8">POHON TIMELINE</text>
+    </g>
+    <text x="40" y="60" font-family="Bangers,Impact" font-size="34" fill="#fff" stroke="#141210" stroke-width="2">LHO, KOK ADA 2?!</text>
+  </svg>
+  </div>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:22px}
+.card{background:var(--paper);border:4px solid var(--line);border-radius:6px;padding:20px;box-shadow:6px 6px 0 var(--line)}
+.card h3{margin-bottom:.2em}
+.card .ana{margin-top:10px;padding:10px 12px;border-left:6px solid var(--red);background:var(--bg);font-weight:700;font-size:15px}
+</style>
+<section class="band" id="kamus" style="background:var(--paper);border-block:4px solid var(--line)"><div class="wrap">
+  <h2>Kamus kilat: istilah yang bakal lo denger di bioskop</h2>
+  <p>Baca ini dulu. Kalau temen lo nanya "itu variant ya?" pas film jalan, lo bisa ngangguk dengan percaya diri.</p>
+  <div class="grid" id="terms"></div>
+</div></section>
+
+<style>
+.say{font-weight:900;min-height:3em}
+.meter{height:20px;border:3px solid var(--line);border-radius:99px;overflow:hidden;background:var(--paper);margin:6px 0 4px}
+.meter div{height:100%;width:0;background:var(--red);transition:width .3s}
+#tree .b{transition:opacity .5s}
+</style>
+<section class="band" id="cabang"><div class="wrap">
+  <h2>Main timeline: bikin cabang, terus panggil TVA</h2>
+  <div class="panel sim">
+    <div>
+      <div class="fig"><svg id="tree" viewBox="0 0 600 300" aria-label="Timeline utama dengan cabang-cabang yang bisa ditambah dan dipangkas"></svg></div>
+      <div class="row" style="margin-top:14px"><button id="br">Bikin keputusan nyeleneh</button><button id="prune" class="alt">Panggil TVA</button><button id="free" class="alt" aria-pressed="false">TVA libur</button></div>
+    </div>
+    <div>
+      <p>Garis kuning tebal itu <b>Sacred Timeline</b>. Tiap ada yang ngambil keputusan "di luar naskah", lahir cabang baru beserta variant-nya. Dulu TVA rajin mangkas cabang. Sekarang? Coba aja klik "TVA libur".</p>
+      <p class="say" id="brlog" aria-live="polite">Timeline masih rapi. Membosankan, tapi aman.</p>
+      <div class="mut">Kepadatan multiverse</div>
+      <div class="meter"><div id="brbar"></div></div>
+      <p class="mut" id="brcount">0 cabang</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px;align-items:center}
+.fig{position:relative;min-height:300px;border:4px solid var(--line);border-radius:6px;background:#1a1712;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.steps{list-style:none;padding:0;margin:14px 0}
+.steps li{padding:8px 12px;border:3px solid var(--line);border-radius:8px;margin-bottom:8px;background:var(--paper);opacity:.45;transition:opacity .3s,transform .3s}
+.steps li.on{opacity:1;transform:translateX(6px);background:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row button.alt{background:var(--paper);color:var(--ink)}
+@media(max-width:760px){.sim{grid-template-columns:1fr}}
+</style>
+<section class="band" id="incursion"><div class="wrap">
+  <h2>Incursion: dua Bumi, satu tempat parkir</h2>
+  <div class="panel sim">
+    <div>
+      <div class="fig" id="simfig"><svg id="sim" viewBox="0 0 400 300" aria-label="Simulasi dua Bumi mendekat lalu tabrakan"></svg></div>
+      <div class="row" style="margin-top:14px"><button id="go">Tabrakin!</button><button id="reset" class="alt">Ulang</button></div>
+    </div>
+    <div>
+      <p>Bayangin dua orang dari universe beda nyampe ke <b>satu slot parkir yang sama</b> barengan. Nggak ada yang mau ngalah. Ujungnya: dua-duanya ringsek. Itulah incursion.</p>
+      <ol class="steps" id="steps">
+        <li>Satu universe hancur "sebelum waktunya", multiverse jadi goyang dan saling desak.</li>
+        <li>Langit jadi merah, dan Bumi lain muncul di langit lo. Selalu Bumi, selalu Bumi.</li>
+        <li>Di komiknya, ada sekitar 8 jam sebelum tabrakan.</li>
+        <li>Kalau dibiarkan, dua universe musnah, lalu jadi efek domino ke universe lain.</li>
+        <li>Satu-satunya "jalan keluar": hancurin salah satu Bumi. Iya, segelap itu.</li>
+      </ol>
+      <p class="mut">Aturan di atas versi komik (Secret Wars karya Jonathan Hickman). Film boleh ngubah. Di MCU, incursion udah pernah dibahas di Doctor Strange in the Multiverse of Madness.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tl{position:relative;margin-top:24px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:6px;background:var(--line);border-radius:3px}
+.ev{position:relative;margin-bottom:20px}
+.ev::before{content:"";position:absolute;left:-30px;top:16px;width:18px;height:18px;border-radius:50%;background:var(--red);border:4px solid var(--line)}
+.ev .yr{font-family:Bangers,Impact;font-size:22px;color:var(--red)}
+.ev.big{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ev.big .yr{color:#ffd60a}
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:10px}
+</style>
+<section class="band" id="loki" style="background:var(--paper);border-block:4px solid var(--line)"><div class="wrap">
+  <h2>"Lho, Loki kan udah mati?" Iya. Tapi yang mati itu Loki yang lain.</h2>
+  <p>Ini sumber kebingungan nomor satu. Kuncinya satu kata: <b>variant</b>. Loki yang lo liat di Doomsday bukan Loki yang dicekik di Infinity War.</p>
+  <div class="tl">
+    <div class="ev card"><div class="yr">Infinity War (2018)</div>Loki "asli" dicekik Thanos. Mati beneran. Dadah.</div>
+    <div class="ev card"><div class="yr">Endgame (2019)</div>Avengers time-travel ke New York 2012. Kacau, Tesseract jatuh, Loki versi 2012 nyolong dan kabur. Bercabanglah timeline baru, lahir <b>Loki variant</b>.</div>
+    <div class="ev card"><div class="yr">Series Loki season 1 (2021)</div>Loki variant ini langsung ditangkep TVA, polisi waktu. Lama-lama dia jadi... orang baik? Ketemu Sylvie (variant Loki juga) dan He Who Remains, si pengatur timeline.</div>
+    <div class="ev card"><div class="yr">Series Loki season 2 (2023)</div>Mesin penjaga timeline meledak. Solusi Loki: dia sendiri duduk di ujung waktu dan <b>megangin semua cabang timeline</b> pakai tangan, sampai bentuknya jadi pohon (ala Yggdrasil). Gelarnya naik jadi "God of Stories". Pengorbanan, tapi bukan mati.</div>
+    <div class="ev card"><div class="yr">Endgame: Encore (2026)</div>Re-rilis Endgame dengan adegan baru. Di post-credit: Steve dan Peggy lagi dansa, ada yang ngetok pintu. Loki masuk, nawarin bantuan, dan bawa kabar soal ancaman <b>Doctor Doom</b>.</div>
+    <div class="ev card big"><div class="yr">Doomsday (16 Des 2026 di Indonesia)</div>Loki balik. Sutradaranya (Russo bersaudara) bilang dia tetep God of Mischief, tapi bakal dapet "inkarnasi baru". Gimana dia bisa lepas dari tugas megangin timeline? Belum dijelasin. Tom Hiddleston sendiri pernah ngoreksi Jimmy Kimmel: Loki <b>masih</b> megang timeline.</div>
+  </div>
+  <div class="panel sim" style="margin-top:28px">
+    <div class="fig"><svg id="hold" viewBox="0 0 400 300" aria-label="Cabang-cabang timeline yang stabil saat tombol ditahan"></svg></div>
+    <div>
+      <h3>Coba jadi Loki 10 detik</h3>
+      <p>Tahan tombolnya buat megangin semua cabang timeline. Lepas sebentar aja, langsung berantakan. Ini kerjaan Loki di ujung waktu, tiap detik, selamanya.</p>
+      <button id="holdbtn" style="width:100%;touch-action:none;user-select:none;-webkit-user-select:none">Tahan buat megang timeline</button>
+      <p class="say" id="holdlog" aria-live="polite">Belum dipegang. Multiverse lagi goyang.</p>
+      <div class="meter"><div id="holdbar"></div></div>
+      <p class="mut" id="holdsec">Lu udah megang 0 detik</p>
+    </div>
+  </div>
+  <h3 style="margin-top:28px">Jadi gimana dia bisa keluar? Yang pasti vs yang tebakan</h3>
+  <div class="verdict">
+    <div class="card"><span class="tag b">Resmi</span><p>Loki di Doomsday = Loki variant 2012 dari series. Dia udah tau soal Doom. Hiddleston bilang Feige nggak bisa ngelanjutin cerita multiverse tanpa Loki.</p></div>
+    <div class="card"><span class="tag r">Teori fans</span><p>Doom nyulik Loki buat ngacak semua timeline dan ngumpulin hero dari mana-mana. Atau: "inkarnasi baru" itu Loki nyamar jadi Steve. Atau: adegan pintu itu kejadian <i>sebelum</i> season 2.</p></div>
+    <div class="card"><span class="tag">Jawaban jujur</span><p>Belum ada yang tau. Kalau ada yang ngaku pasti tau sebelum 16 Desember, dia nebak.</p></div>
+  </div>
+</div></section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:20px}
+.duo .card h3{font-size:24px}
+.quote{font-family:Bangers,Impact;font-size:clamp(26px,4vw,38px);line-height:1.15;margin:8px 0}
+</style>
+<section class="band" id="cap"><div class="wrap">
+  <h2>"Lho, Captain America kan udah pensiun jadi kakek-kakek?"</h2>
+  <p>Iya, di akhir Endgame Steve Rogers udah tua dan nyerahin perisainya ke Sam Wilson. Tapi kuncinya lagi-lagi satu kata: <b>cabang</b>.</p>
+  <div class="duo">
+    <div class="card"><span class="tag b">Yang terjadi di Endgame</span><h3>Steve nggak "pulang", dia mampir kelamaan</h3><p>Abis balikin Infinity Stones ke masa lalu, Steve milih tinggal di tahun 1940-an sama Peggy Carter. Marvel udah konfirmasi: keputusan itu bikin <b>timeline cabang baru</b>, bukan ngubah sejarah utama. Jadi ada Steve yang hidup bahagia di "universe sebelah".</p></div>
+    <div class="card"><span class="tag b">Trailer pertama Doomsday</span><h3>Steve jadi bapak-bapak</h3><p>Teaser-nya nunjukin Steve naik motor ke rumah pedesaan, terus gendong bayi. Tulisannya "Steve Rogers will return", sengaja <b>bukan</b> "Captain America". Soalnya Captain America sekarang ya Sam.</p></div>
+    <div class="card"><span class="tag b">Endgame: Encore</span><h3>Pintu diketok Loki</h3><p>Pas Steve dan Peggy lagi dansa, ada yang ngetok. Steve ngumpet, Peggy buka pintu. Loki bilang dia bisa bantu mereka berdua. Kata sutradaranya, momen itu titik lahirnya cerita Doomsday.</p></div>
+  </div>
+  <div class="panel" style="margin-top:24px">
+    <div class="quote">Jadi kebahagiaan Steve itu... bisa jadi sumber masalahnya?</div>
+    <p><span class="tag r">Teori fans</span> Cabang timeline Steve itu "nggak resmi". Ada yang nebak TVA mau mangkas cabang itu, ada juga yang nebak efek cabang ini yang ngancurin dunia Doom dan bikin incursion mulai. Kalau bener, Loki dateng buat nyelametin keluarga kecil Steve sebelum semuanya runtuh.</p>
+    <p><span class="tag b">Resmi</span> Chris Evans bilang arc Steve di film ini berat banget dan Russo bersaudara "ngehajar" karakternya habis-habisan. Dia juga bilang yang bikin dia mau balik itu Robert Downey Jr. ikut balik.</p>
+    <p class="mut">Plot twist kecil buat diskusi di bioskop: berarti di film ini ada dua orang yang pernah jadi Captain America. Siap-siap bingung siapa yang dipanggil "Cap".</p>
+  </div>
+</div></section>
+
+<style>
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:20px}
+.uni{border:4px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper);box-shadow:6px 6px 0 var(--line)}
+.uni header{padding:14px 18px;color:#fff;font-family:Bangers,Impact;font-size:28px;line-height:1.1}
+.uni header small{display:block;font-family:Nunito;font-size:13px;font-weight:900;opacity:.9}
+.uni div{padding:14px 18px}
+</style>
+<section class="band" id="peta"><div class="wrap">
+  <h2>Peta universe: siapa dateng dari mana</h2>
+  <p>Inti film ini: hero dari beberapa universe yang dunianya mulai saling tabrakan, kumpul buat ngelawan Doctor Doom. Kenalan dulu sama "kampung"-nya masing-masing.</p>
+  <div class="map" id="map"></div>
+  <div class="panel" style="margin-top:26px">
+    <h3>Tapi kok Avengers malah berantem sama X-Men?</h3>
+    <p>Di komik Secret Wars, dua universe yang mau tabrakan otomatis nganggep satu sama lain musuh. Rumor dari insider (belum resmi): X-Men di film ini udah selamat dari banyak incursion, capek dan trauma, jadi pas Avengers dan Fantastic Four dateng "mau bantu", mereka kira ini tim penghancur. Klasik: salah paham dulu, kerja sama belakangan.</p>
+    <p class="mut">Dan soal Robert Downey Jr. jadi Doom: apakah Doom ini "variant Tony Stark" atau orang lain yang kebetulan mukanya sama, belum dijelasin resmi.</p>
+  </div>
+</div></section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:18px}
+.pr .card{display:flex;gap:12px;align-items:flex-start}
+.pr b.lv{flex:none;font-family:Bangers,Impact;font-size:15px;padding:2px 8px;border-radius:6px;border:2px solid var(--line)}
+.lv.w{background:var(--red);color:#fff}.lv.p{background:var(--blue);color:#fff}.lv.o{background:var(--bg)}
+</style>
+<section class="band" id="pr" style="background:var(--paper);border-block:4px solid var(--line)"><div class="wrap">
+  <h2>PR nonton sebelum ke bioskop</h2>
+  <p>Nggak punya waktu nonton 30 judul? Santai. Ini versi minimalis, urut dari yang paling penting.</p>
+  <div class="pr" id="prlist"></div>
+</div></section>
+
+<style>
+.vform{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.vform input{flex:1 1 220px;font:inherit;font-size:16px;min-height:48px;padding:8px 14px;border:3px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.vform input:focus-visible{outline:4px solid var(--blue);outline-offset:2px}
+.vcard{display:none;border:4px solid var(--line);border-radius:6px;background:var(--bg);padding:20px;box-shadow:6px 6px 0 var(--line)}
+.vcard.on{display:block;animation:pop .35s ease-out}
+@keyframes pop{from{transform:scale(.9) rotate(-2deg);opacity:0}}
+.vcard .earth{font-family:Bangers,Impact;font-size:clamp(40px,7vw,64px);line-height:1;color:var(--red)}
+</style>
+<section class="band" id="variant" style="background:var(--paper);border-block:4px solid var(--line)"><div class="wrap">
+  <h2>Cari variant lu sendiri</h2>
+  <p>Di multiverse, lu juga punya variant. Ketik nama lu, terus liat lu jadi apa di universe lain. Klik lagi buat pindah universe.</p>
+  <form class="vform" id="vform"><input id="vname" placeholder="Nama lu atau nama pacar lu" maxlength="30" autocomplete="off" aria-label="Nama"><button type="submit">Cari variant</button></form>
+  <div class="vcard" id="vcard" aria-live="polite">
+    <div class="mut">Laporan resmi TVA</div>
+    <div class="earth" id="vearth"></div>
+    <p id="vtext" style="font-size:18px;font-weight:700"></p>
+    <p><span class="tag r" id="vstat"></span></p>
+    <button id="vcopy" class="alt" type="button" style="background:var(--paper);color:var(--ink)">Salin buat dishare</button>
+    <span class="mut" id="vcopied"></span>
+  </div>
+</div></section>
+
+<style>
+.q{margin-bottom:18px}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.opts button{background:var(--paper);color:var(--ink)}
+.opts button.ok{background:#2fa84f;color:#fff}.opts button.no{background:var(--red);color:#fff}
+.fb{min-height:1.6em;font-weight:700;margin-top:8px}
+#score{font-family:Bangers,Impact;font-size:32px}
+</style>
+<section class="band" id="kuis"><div class="wrap">
+  <h2>Kuis: udah lulus jadi bukan-dummy belum?</h2>
+  <div class="panel"><div id="quiz"></div><div id="score" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--paper)}
+footer a{color:#ffd60a}
+footer ul{padding-left:18px;font-size:15px}
+</style>
+<footer class="band"><div class="wrap">
+  <h3>Catatan kecil</h3>
+  <p style="font-size:15px">Halaman fans, bukan dari Marvel atau Disney. Ilustrasinya bikinan sendiri, bukan foto film. Info per 10 Desember 2026; yang berlabel rumor atau teori bisa meleset total begitu filmnya keluar.</p>
+  <p style="font-size:15px">Bacaan lanjutan:</p>
+  <ul>
+    <li><a href="https://movies.disney.com/avengers-doomsday">Disney: halaman resmi Avengers: Doomsday</a></li>
+    <li><a href="https://www.slashfilm.com/2271945/avengers-endgame-encore-loki-ending-cameo-explained-directors/">SlashFilm: cameo Loki di Endgame Encore</a></li>
+    <li><a href="https://www.slashfilm.com/2269097/avengers-endgame-encore-new-ending-post-credits-scenes-explained/">SlashFilm: adegan baru Endgame Encore</a></li>
+    <li><a href="https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-teaser-chris-evans-returns-steve-rogers-1235489524/">Rolling Stone: teaser Steve Rogers</a></li>
+    <li><a href="https://www.slashfilm.com/2335456/multiversal-incursions-marvel-avengers-doomsday-explained/">SlashFilm: apa itu incursion</a></li>
+    <li><a href="https://www.inverse.com/entertainment/which-marvel-universe-is-which-doomsday">Inverse: universe mana yang mana</a></li>
+    <li><a href="https://thedirect.com/article/mcu-change-marvel">The Direct: X-Men dan Earth-10005</a></li>
+  </ul>
+</div></footer>
+
+<script>
+{
+const esc=s=>s;
+const terms=[
+ ["Multiverse","Banyak universe yang jalan barengan. Tiap universe punya versi Bumi dan hero sendiri.","Kayak Indomie: rasanya puluhan, merknya tetep satu."],
+ ["Timeline","Alur sejarah satu universe. Tiap ada keputusan besar yang \"nyimpang\", timeline bisa bercabang.","Kayak save-an game. Pilih jalan lain, jadi file baru."],
+ ["Sacred Timeline","Timeline \"resmi\" versi TVA. Dulu cabang lain dipangkas biar cuma satu ini yang hidup.","Kayak grup WA keluarga yang admin-nya hapus semua chat off-topic."],
+ ["Variant","Versi lain dari karakter yang sama, dari timeline/universe beda. Muka sama, nasib beda.","Kayak lo di universe lain yang jadi atlet. Masih lo, tapi beda hidup."],
+ ["TVA","Time Variance Authority. Kantor birokrasi yang ngurusin timeline, lengkap dengan meja, berkas, dan antrean.","Kayak kantor samsat, tapi yang diurus realitas."],
+ ["Incursion","Dua Bumi dari universe beda masuk ke ruang yang sama dan saling hancurin. Ancaman utama film ini.","Kayak dua mobil rebutan satu slot parkir, dua-duanya ringsek."],
+ ["Earth-616 dan kawan-kawan","Kode nama universe. Angkanya cuma label, jangan dihafal. 616 itu MCU utama, 828 dunianya Fantastic Four.","Kayak plat nomor. B, D, L, semuanya mobil."],
+ ["Doctor Doom","Victor von Doom, jenius sekaligus penguasa negara Latveria. Di komik, dia yang \"menang\" pas multiverse runtuh. Diperanin Robert Downey Jr.","Kayak bos terakhir yang ngerasa dia satu-satunya yang bisa ngatur semuanya."]
+];
+document.getElementById('terms').innerHTML=terms.map(t=>`<article class="card"><h3>${t[0]}</h3><p>${t[1]}</p><div class="ana">${t[2]}</div></article>`).join('');
+
+const unis=[
+ ["#1d8fe0","Earth-616","MCU utama","Avengers yang lo kenal: Thor, Sam (Captain America baru), Bucky, Ant-Man, plus geng Thunderbolts. Dunia yang udah ngalamin Thanos dan Endgame."],
+ ["#ff9a1f","Earth-828","Dunia retro-futuristik","Rumahnya Fantastic Four (dari film First Steps), dunia gaya tahun 60-an versi masa depan. Doctor Doom juga muncul di post-credit film itu."],
+ ["#7b3fbf","Dunia X-Men","Kemungkinan Earth-10005","X-Men versi film-film Fox lama: Xavier, Magneto, Cyclops, Mystique, Gambit. Post-credit Endgame Encore nunjukin Earth-10005 lagi kena incursion."],
+ ["#141210","Ujung waktu","Tempat Loki duduk","Bukan universe, tapi titik di ujung waktu tempat Loki megangin semua cabang timeline. Kalau dia lepas, semuanya bisa ambruk."]
+];
+document.getElementById('map').innerHTML=unis.map(u=>`<article class="uni"><header style="background:${u[0]}">${u[1]}<small>${u[2]}</small></header><div>${u[3]}</div></article>`).join('');
+
+const pr=[
+ ["w","Wajib","Endgame (2019)","Doomsday dibilang sekuel langsung Endgame."],
+ ["w","Wajib","Loki season 1 dan 2","Kunci buat ngerti variant, TVA, dan nasib Loki."],
+ ["w","Wajib","The Fantastic Four: First Steps (2025)","Kenalan sama Earth-828 dan liat Doom pertama kali."],
+ ["p","Penting","Doctor Strange in the Multiverse of Madness","Pertama kalinya incursion dijelasin di MCU."],
+ ["p","Penting","Thunderbolts* (2025)","Tim Avengers baru yang ikut nongol."],
+ ["o","Bonus","The Marvels (post-credit)","Petunjuk awal dunia X-Men nyambung ke MCU."],
+ ["o","Bonus","Deadpool & Wolverine","Contoh TVA dan universe Fox dalam mode bercanda."]
+];
+document.getElementById('prlist').innerHTML=pr.map(p=>`<div class="card"><b class="lv ${p[0]}">${p[1]}</b><div><b>${p[2]}</b><br><span class="mut">${p[3]}</span></div></div>`).join('');
+
+const qs=[
+ ["Loki di Doomsday itu...",["Loki yang mati di Infinity War, dihidupin lagi","Loki variant dari 2012 yang kabur bawa Tesseract","Kembarannya Loki"],1,"Betul. Yang mati di Infinity War beda orang. Yang ini kabur di Endgame terus dibina TVA."],
+ ["Incursion itu apa?",["Dua Bumi dari universe beda tabrakan","Alien nyerbu Bumi","Time travel yang gagal"],0,"Yap. Dua Bumi, satu ruang, dua-duanya hancur."],
+ ["Kenapa Steve Rogers muda bisa muncul lagi?",["Dia minum ramuan awet muda","Dia hidup di timeline cabang sama Peggy sejak Endgame","Itu sebenernya Sam pakai topeng"],1,"Mantap. Pilihan Steve tinggal di masa lalu bikin cabang timeline sendiri."],
+ ["Variant itu...",["Kostum baru superhero","Versi lain karakter dari timeline atau universe lain","Virus dari luar angkasa"],1,"Pas. Muka sama, hidup beda."],
+ ["Fantastic Four asalnya dari universe mana?",["Earth-616","Earth-828","Earth-10005"],1,"Bener, Earth-828 yang retro itu."]
+];
+let score=0,answered=0;
+const qz=document.getElementById('quiz');
+qz.innerHTML=qs.map((q,i)=>`<div class="q"><b>${i+1}. ${q[0]}</b><div class="opts">${q[1].map((o,j)=>`<button data-q="${i}" data-o="${j}">${o}</button>`).join('')}</div><div class="fb" id="fb${i}"></div></div>`).join('');
+qz.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const i=+b.dataset.q,j=+b.dataset.o,q=qs[i],box=b.parentElement;
+ if(box.dataset.done)return;box.dataset.done=1;answered++;
+ const right=j===q[2];if(right)score++;
+ box.querySelectorAll('button').forEach((x,k)=>{if(k===q[2])x.classList.add('ok');else if(x===b)x.classList.add('no')});
+ document.getElementById('fb'+i).textContent=right?q[3]:'Hampir. Jawabannya: '+q[1][q[2]]+'.';
+ if(answered===qs.length)document.getElementById('score').textContent=score===qs.length?`${score}/${qs.length}: Selamat, lo resmi bukan dummy lagi!`:`${score}/${qs.length}: Lumayan. Scroll ke atas sekali lagi, terus siap nonton.`;
+});
+
+const s=document.getElementById('sim'),steps=[...document.querySelectorAll('#steps li')];
+let t=0,raf=0,run=false;
+function draw(){
+ const p=Math.min(t,1),gap=150*(1-p),x1=200-60-gap*.5,x2=200+60+gap*.5;
+ const red=Math.round(26+p*170);
+ const crash=p>=1;
+ s.innerHTML=`<rect width="400" height="300" fill="rgb(${red},${Math.round(23+p*10)},18)"/>
+ ${[...Array(30)].map((_,k)=>`<circle cx="${(k*53)%400}" cy="${(k*97)%300}" r="1.6" fill="#fff" opacity=".6"/>`).join('')}
+ <circle cx="${x1}" cy="150" r="60" fill="#1d8fe0" stroke="#141210" stroke-width="4" opacity="${crash?.25:1}"/>
+ <circle cx="${x2}" cy="150" r="60" fill="#ff9a1f" stroke="#141210" stroke-width="4" opacity="${crash?.25:1}"/>
+ <text x="${x1}" y="157" text-anchor="middle" font-family="Bangers,Impact" font-size="22" fill="#fff">BUMI A</text>
+ <text x="${x2}" y="157" text-anchor="middle" font-family="Bangers,Impact" font-size="22" fill="#fff">BUMI B</text>
+ ${crash?`<polygon points="200,60 222,118 282,100 240,146 296,176 230,182 246,244 200,204 154,244 170,182 104,176 160,146 118,100 178,118" fill="#ffd60a" stroke="#141210" stroke-width="5"/><text x="200" y="168" text-anchor="middle" font-family="Bangers,Impact" font-size="40" fill="#141210">BOOM</text>`:''}
+ <text x="14" y="30" font-family="Bangers,Impact" font-size="22" fill="#fff2a8">SISA WAKTU: ${Math.max(0,8-8*p).toFixed(1)} JAM</text>`;
+ const n=crash?5:Math.floor(p*4)+1;
+ steps.forEach((li,k)=>li.classList.toggle('on',run||t>0?k<n:false));
+}
+function tick(){t+=0.006;draw();if(t<1)raf=requestAnimationFrame(tick)}
+document.getElementById('go').addEventListener('click',()=>{cancelAnimationFrame(raf);run=true;if(t>=1)t=0;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){t=1;draw()}else tick()});
+document.getElementById('reset').addEventListener('click',()=>{cancelAnimationFrame(raf);t=0;run=false;draw()});
+draw();
+
+/* cabang timeline */
+const tree=document.getElementById('tree'),brlog=document.getElementById('brlog'),brbar=document.getElementById('brbar'),brcount=document.getElementById('brcount'),freeBtn=document.getElementById('free');
+const why=["Lu milih nggak bangun kesiangan","Steve milih tinggal sama Peggy","Loki 2012 kabur bawa Tesseract","Thanos milih jadi petani lebih awal","Tony nggak jadi bikin armor","Lu bales chat mantan jam 2 pagi","Thor potong rambut pendek lebih cepet","Kucing tetangga nyebrang ke kiri, bukan ke kanan","Indomie ganti resep (amit-amit)","Hulk milih jadi ahli yoga"];
+let brs=[],freeT=0,wi=0;
+function drawTree(){
+ const n=brs.length,hot=Math.min(n/12,1);
+ const bg=`rgb(${Math.round(26+hot*160)},${Math.round(23+hot*8)},18)`;
+ tree.innerHTML=`<rect width="600" height="300" fill="${bg}"/>`+
+ brs.map((b,i)=>{const k=26+(i%5)*24,y=150+b.d*k,c=i%2?'#ff9a1f':'#5fc4ff';
+  return `<g class="b"><path d="M${b.x} 150 C${b.x+50} 150 ${b.x+60} ${y} ${b.x+120} ${y} L600 ${y}" fill="none" stroke="${c}" stroke-width="4"/><circle cx="${b.x}" cy="150" r="7" fill="${c}" stroke="#141210" stroke-width="3"/></g>`}).join('')+
+ `<line x1="0" y1="150" x2="600" y2="150" stroke="#ffd60a" stroke-width="12"/>
+ <text x="14" y="30" font-family="Bangers,Impact" font-size="22" fill="#fff2a8">${n>=12?'MULTIVERSE SESAK! RAWAN INCURSION':'SACRED TIMELINE'}</text>`;
+ brbar.style.width=Math.min(100,n/12*100)+'%';
+ brcount.textContent=n+' cabang, '+n+' variant baru lahir';
+}
+function addBr(auto){
+ if(brs.length>=24)return;
+ brs.push({x:30+Math.random()*400,d:Math.random()<.5?-1:1});
+ const w=why[wi++%why.length];
+ brlog.textContent=brs.length>=12?'Langit mulai merah. Universe saling desak. Ini persis resep incursion.':(auto?'TVA libur, cabang tumbuh sendiri: ':'Cabang baru! Gara-gara: ')+(brs.length>=12?'':w+'.');
+ drawTree();
+}
+function setFree(on){
+ clearInterval(freeT);freeBtn.setAttribute('aria-pressed',on);freeBtn.textContent=on?'TVA balik kerja':'TVA libur';
+ if(on)freeT=setInterval(()=>addBr(true),650);
+}
+document.getElementById('br').addEventListener('click',()=>addBr(false));
+freeBtn.addEventListener('click',()=>setFree(freeBtn.getAttribute('aria-pressed')!=='true'));
+document.getElementById('prune').addEventListener('click',()=>{
+ setFree(false);if(!brs.length){brlog.textContent='Nggak ada yang perlu dipangkas. TVA balik tidur.';return}
+ tree.querySelectorAll('.b').forEach(p=>p.style.opacity=0);
+ brlog.textContent='TVA dateng, '+brs.length+' cabang dipangkas. Semua variant di sana... ya, gitu deh.';
+ setTimeout(()=>{brs=[];drawTree()},500);
+});
+drawTree();
+
+/* pegang timeline ala Loki */
+const hs=document.getElementById('hold'),hb=document.getElementById('holdbtn'),hlog=document.getElementById('holdlog'),hbar=document.getElementById('holdbar'),hsec=document.getElementById('holdsec');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let holding=false,stab=0,held=0,last=performance.now(),tt=0;
+function drawHold(){
+ const wob=(1-stab),col=stab>.7?'#ffd60a':stab>.35?'#ff9a1f':'#ff3b2f';
+ let p='';
+ for(let i=0;i<9;i++){
+  const base=-1.2+i*0.3,j=calm?0:Math.sin(tt*3+i*1.7)*0.35*wob,a=base*(1+wob*0.9)+j;
+  const len=190-wob*40,x=200+Math.sin(a)*len,y=280-Math.cos(a)*len,cx=200+Math.sin(a*.5)*len*.5,cy=280-Math.cos(a*.5)*len*.6;
+  p+=`<path d="M200 280 Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)}" stroke="${col}" stroke-width="${3+stab*3}" fill="none" stroke-linecap="round" opacity="${.5+stab*.5}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="${col}"/>`;
+ }
+ hs.innerHTML=`<rect width="400" height="300" fill="#1a1712"/><circle cx="200" cy="280" r="${40+stab*30}" fill="${col}" opacity=".18"/>${p}<circle cx="200" cy="280" r="12" fill="#fff2a8" stroke="#141210" stroke-width="3"/>`;
+}
+function loop(now){
+ const dt=Math.min((now-last)/1000,.1);last=now;tt+=dt;
+ stab=Math.max(0,Math.min(1,stab+(holding?0.9:-0.6)*dt));
+ if(holding)held+=dt;
+ hbar.style.width=(stab*100)+'%';
+ hsec.textContent='Lu udah megang '+held.toFixed(1)+' detik';
+ if(holding)hlog.textContent=held>=10?'10 detik! Selamat. Loki udah megang selamanya, lho.':stab>.7?'Stabil. Semua universe aman di tangan lu.':'Nahan... cabang mulai nyatu.';
+ else if(stab<.3)hlog.textContent=held>0?'Lu lepas! Timeline ambyar. Makanya Loki nggak bisa ke mana-mana.':'Belum dipegang. Multiverse lagi goyang.';
+ drawHold();requestAnimationFrame(loop);
+}
+const on=e=>{e.preventDefault();holding=true;try{hb.setPointerCapture(e.pointerId)}catch(_){}};
+const off=()=>{holding=false};
+hb.addEventListener('pointerdown',on);hb.addEventListener('pointerup',off);hb.addEventListener('pointercancel',off);hb.addEventListener('lostpointercapture',off);
+hb.addEventListener('contextmenu',e=>e.preventDefault());
+hb.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();holding=true}});
+hb.addEventListener('keyup',off);hb.addEventListener('blur',off);
+requestAnimationFrame(loop);
+
+/* variant generator */
+const jobs=["jadi pawang hujan resmi Avengers","buka warung pecel lele lintas dimensi","jadi admin grup WA kantor TVA","jadi stuntman Thor pas adegan bahaya","jualan cilok di tengah Battleworld","jadi satpam di markas Avengers","jadi influencer yang review perisai","jadi kurir paket antar-universe","jadi tukang parkir pas incursion","jadi guru les Doctor Doom waktu kecil"];
+const quirks=["Selalu telat 5 menit, bahkan ke kiamat","Takut sama kucing, semua variant kucing","Bisa ngobrol sama Tesseract","Nggak pernah kena spoiler sekali pun","Punya variant lain yang lebih cakep, dan itu nyebelin","Alergi time travel, tiap lompat waktu bersin"];
+const stats=["Aman, timeline lu diakui TVA","Masuk daftar pangkas TVA minggu depan","Universe lu kena incursion, sisa 8 jam","Lagi direkrut Doom jadi asisten","Diselamatin Loki, utang budi seumur hidup"];
+let roll=0,vtxt='';
+const hash=s=>{let h=2166136261;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,16777619)}return h>>>0};
+document.getElementById('vform').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('vname').value.trim()||'Lu';
+ const h=hash(name.toLowerCase()+'#'+(roll++));
+ const earth=1000+h%9000,job=jobs[h%jobs.length],q=quirks[(h>>>4)%quirks.length],st=stats[(h>>>8)%stats.length];
+ document.getElementById('vearth').textContent='Earth-'+earth;
+ document.getElementById('vtext').textContent=`${name} di Earth-${earth} ${job}. ${q}.`;
+ document.getElementById('vstat').textContent=st;
+ document.getElementById('vcopied').textContent='';
+ vtxt=`Variant gua: ${name} dari Earth-${earth}, ${job}. ${q}. Status: ${st}. Variant lu apa?`;
+ const c=document.getElementById('vcard');c.classList.remove('on');void c.offsetWidth;c.classList.add('on');
+});
+document.getElementById('vcopy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(vtxt);document.getElementById('vcopied').textContent=' Kesalin!'}catch(_){document.getElementById('vcopied').textContent=' Gagal nyalin, screenshot aja.'}
+});
+}
+</script>
+</body>
+</html>
